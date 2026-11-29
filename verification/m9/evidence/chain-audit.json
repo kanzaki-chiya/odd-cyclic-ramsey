@@ -1,0 +1,17 @@
+{
+  "scope": "all accepted ledger chain, exact source/public hashes, and actual stream checkpoint; rejected failures are outside accepted ledgers",
+  "steps": 194751,
+  "hints": 10094523,
+  "batches": 1827,
+  "terminal": false,
+  "source_bytes": 638188017,
+  "artifact_bytes": 4458474616,
+  "last_record_sha256": "a06eeb0c9443948af9deeff67e2215f23e60720a511b590fb0d74c9ec80b216f",
+  "input_identity": {
+    "steps_sha256": "b4a34a6569164f3edbb55be3b08972086c366ff22b9f6f37e31b0d5a4f415b70",
+    "steps_bytes": 875941581,
+    "cnf_sha256": "60a4066791a228d32dd3d01590dbc0a78267c4c3ec4f233bdcc29c824edc7cfe",
+    "initial_manifest_sha256": "d7231ffa8b0d1298e55385332d75a1c302aa9b7b66e061f053db319ade9e3376"
+  },
+  "checkpoint_byte_identical": true
+}

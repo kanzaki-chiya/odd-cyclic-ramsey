@@ -15,3 +15,7 @@ lake env lean verification/OddMilestoneCheck.lean
 ```
 
 The toolchain and Mathlib revision are pinned. The final command checks the expanded definitions of cyclic order, nested matching, monotone path, and exact Ramsey number, and prints the axioms of the audited results. The expected axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+
+## The case `k = 9`, `l = 4`
+
+The [certificate replay report](verification/m9/README.md) gives the exact CNF, the graph-to-CNF proof, and the audited prefix of 194,751 steps toward a Lean proof of `IsExactRamseyNumber 9 4 28`. The prefix ends at a nonempty clause.

@@ -1,0 +1,8 @@
+M9Binding.Frozen194751.initial_sat_of_cnf {a : ℕ → Bool} (h : CyclicRamsey.K9SatAll a CyclicRamsey.k9Cnf2c) :
+  M9ReplayDag.InitSat a
+'M9Binding.Frozen194751.initial_sat_of_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+M9Binding.Frozen194751.last_sat_of_cnf {a : ℕ → Bool} (h : CyclicRamsey.K9SatAll a CyclicRamsey.k9Cnf2c) :
+  CyclicRamsey.k9SatBitClause a M9ReplayDagFull.c212352
+'M9Binding.Frozen194751.last_sat_of_cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+CyclicRamsey.M9Closure.exact_nine_four_of_cnf_unsat
+  (hunsat : ∀ (a : ℕ → Bool), ¬CyclicRamsey.K9SatAll a CyclicRamsey.k9Cnf2c) : CyclicRamsey.IsExactRamseyNumber 9 4 28

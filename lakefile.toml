@@ -9,3 +9,6 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "CyclicRamsey"
+
+[[lean_lib]]
+name = "Research"

@@ -1,0 +1,8 @@
+{
+  "scope": "separate full compact descriptor reconstruction; not part of the source/public audit",
+  "jobs": 3068,
+  "all_exact_sha": true,
+  "seconds": 45.67877544200019,
+  "registry_records": 3820,
+  "registry_sha256": "b59623ede6e2f1a2976bb41ca9372e0bc901b349aefce181af99b65ba2fe112c"
+}
