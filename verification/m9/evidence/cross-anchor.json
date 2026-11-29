@@ -1,0 +1,18 @@
+{
+  "old_steps": 152962,
+  "new_steps": 194751,
+  "added_steps": 41789,
+  "added_hints": 2751273,
+  "added_batches": 455,
+  "old_package_sha256": "41057b5782abda652ca8053e2b0e66e1a34908d5e63668b42a8ec2c1ed1a1e2e",
+  "old_manifest_files_rechecked": 3564,
+  "old_ledger_files_byte_identical": 1372,
+  "old_compact_descriptors_byte_identical": 2158,
+  "old_registry_prefix_records_byte_identical": 2910,
+  "old_registry_chain_head": "977dcd0c4c62b93434c042d91a1d6bff467923a6fd136e9de7f9f2dbe342cacb",
+  "old_checkpoint_sha256": "a6f16002798b537addda34d87c96e7994346280ee03fe06e741ec0e5730ae502",
+  "new_checkpoint_sha256": "35278c4e7c46aca1e931787c19bf5d598f367d70f8aad1e29708968793483664",
+  "old_last_ledger_sha256": "1c58075708318ee5f595e043b501565509951eaa144c696be14b5b109e9ebdfe",
+  "new_first_previous_sha256": "1c58075708318ee5f595e043b501565509951eaa144c696be14b5b109e9ebdfe",
+  "terminal": false
+}

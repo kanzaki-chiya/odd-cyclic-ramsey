@@ -1,0 +1,32 @@
+{
+  "cnf_sha256": "60a4066791a228d32dd3d01590dbc0a78267c4c3ec4f233bdcc29c824edc7cfe",
+  "original_drup": {
+    "bytes": 460641373,
+    "sha256": "ab3ec88d811a6185dd0273972ed12c14020ea158e33e93bbce3743c3853c8294"
+  },
+  "original_drup_check": {
+    "tool": "upstream marijnheule/drat-trim",
+    "source_url": "https://github.com/marijnheule/drat-trim",
+    "source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+    "result": "s VERIFIED",
+    "rup_only": true,
+    "exit_code": 0
+  },
+  "independent_trimmed_check": {
+    "checker_source_sha256": "dc623a825a735f623417dcb72fbb93440fb334f3d4a062846300de82a7c14773",
+    "records": 6368253,
+    "additions": 3177925,
+    "deletions": 3190328,
+    "terminal_empty_clause": true,
+    "stream_to_eof": true,
+    "exit_code": 0
+  },
+  "trimmed_binary": {
+    "bytes": 226129956,
+    "sha256": "30280be841b4a7f27c07f886d40e41a692d3dd921a0a8493f1cbd954141266df"
+  },
+  "independent_untrimmed_attempt": {
+    "result": "timeout; no pass/fail conclusion",
+    "timeout_seconds": 1800
+  }
+}

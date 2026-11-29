@@ -1,0 +1,23 @@
+module
+
+public import Research.M9Binding.InitialBinding
+public import Research.M9Replay.DagSat001826
+
+open CyclicRamsey
+namespace M9Binding.Frozen194751
+@[expose] public section
+
+attribute [local irreducible] k9Cnf2c M9ReplayData.initEnts M9ReplayDagFull.c212352
+
+/-- The checked actual CNF supplies exactly the frozen replay's initial semantics. -/
+theorem initial_sat_of_cnf {a : Nat → Bool} (h : K9SatAll a k9Cnf2c) :
+    M9ReplayDag.InitSat a :=
+  M9Binding.initEnts_sat h
+
+/-- The fixed 194,751-step boundary clause, with no separate initial or hint premise. -/
+theorem last_sat_of_cnf {a : Nat → Bool} (h : K9SatAll a k9Cnf2c) :
+    k9SatBitClause a M9ReplayDagFull.c212352 :=
+  M9ReplayDagFull.sat212352 (initial_sat_of_cnf h)
+
+end
+end M9Binding.Frozen194751
