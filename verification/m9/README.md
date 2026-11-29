@@ -32,7 +32,16 @@ The complete external certificate has also been checked. `drat-trim -U` verified
 
 ## Reproduce the checks
 
-From the repository root, use the pinned Lean toolchain and Mathlib revision to build the graph reduction, conditional theorems, and RUP soundness proof. The last two commands regenerate the exact formula and compare it with the supplied DIMACS file.
+To check the entire published prefix directly from the exact CNF, run the following command from the repository root with Python 3.8 or later (standard library with `lzma`). The checker verifies the compressed and decompressed digests, performs unit propagation for every step, and checks the exact final clause and end of the prefix. The `--negative-test` command changes a hint in memory and checks that the verifier rejects it. These commands reproduce the external RUP check of this prefix.
+
+```sh
+python3 verification/m9/check.py
+python3 verification/m9/check.py --negative-test
+```
+
+[Compressed prefix, 17,799,244 bytes](prefix.steps.xz) · [Prefix digests](evidence/prefix.json)
+
+For the Lean checks, use the pinned Lean toolchain and Mathlib revision to build the graph reduction, conditional theorems, and RUP soundness proof. The last two commands regenerate the exact formula and compare it with the supplied DIMACS file.
 
 ```sh
 lake exe cache get

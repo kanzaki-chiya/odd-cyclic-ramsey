@@ -1,0 +1,13 @@
+{
+  "formula_sha256": "60a4066791a228d32dd3d01590dbc0a78267c4c3ec4f233bdcc29c824edc7cfe",
+  "full_normalized_trace_sha256": "b4a34a6569164f3edbb55be3b08972086c366ff22b9f6f37e31b0d5a4f415b70",
+  "full_normalized_trace_bytes": 875941581,
+  "prefix_bytes": 58286319,
+  "prefix_sha256": "8e7fe80acb729cfe0841ea92e82525023375a28530833b9616d39fae1211c810",
+  "xz_bytes": 17799244,
+  "xz_sha256": "682a2bf65e58601c5ff53b6576c6ae20be775b5331ff9a584712c9960f7788ee",
+  "steps": 194751,
+  "hints": 10094523,
+  "last_clause_id": 212352,
+  "terminal": false
+}
